@@ -1,0 +1,16 @@
+This example will show you how to use a single page bootstrap theme as a template for Spina. The following steps are required
+
+1. Download a theme that includes the HTML template and all the assets. I picked http://startbootstrap.com/template-overviews/grayscale/
+
+2. unzip the file somewhere - outside of your spina folder.
+
+3. We are going to replace the default theme in this example.
+
+4. From the downloaded bootstrap theme - copy the index.html file over on top of the default page layout.
+`[spina-project-folder]/app/views/layouts/default/application.html.erb`
+
+5. edit application.html.erb and replace all the lines that include stylesheets and Javascript with the following
+
+     <%= stylesheet_link_tag    'application', media: 'all', 'data-turbolinks-track' => true %>
+     <%= javascript_include_tag 'application', 'data-turbolinks-track' => true %>
+     <%= csrf_meta_tags %>
