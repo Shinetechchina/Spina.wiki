@@ -44,3 +44,8 @@ We will now modify the theme pages so your content gets displayed. Before we bei
 7. If you have added multiple **page_parts** or fields to your page then you can print them the same way by replacing `:content` with the `:page_part_name`
 
 Reload your website and you should be able to see your new theme.
+
+# Other items
+1. The page title is available as `<%= @page.title %>` for you to display
+2. The menu is available as `<%= render 'spina/shared/navigation' %>` as a list. If you need to render this differently you can look up the navigation partial and change it as required.
+3. You can add other variables to your **view template** as **page_parts** such as color, photo, gallery, line of text. These you can then insert into your view by using `@page.content(:page_part_name)` where `page_part_name` is the name of page part in the configuration file.
