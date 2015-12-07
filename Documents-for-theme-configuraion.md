@@ -66,7 +66,7 @@ module Spina
 end
 theme = Spina::Theme.new
 theme.name = "my_theme"
-theme.config = Spina::DefaultTheme.config
+theme.config = Spina::MyTheme.config
 Spina.register_theme(theme)
 ```
 ### Add page_part to page_parts
