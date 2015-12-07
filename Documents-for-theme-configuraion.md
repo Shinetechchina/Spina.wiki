@@ -43,3 +43,5 @@ Be sure you give these 2 `Spina::Text` components different names, or if with sa
 # structures
 # view_templates
 # custom_pages
+# layout_parts
+# plugins
