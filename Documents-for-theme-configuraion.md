@@ -147,7 +147,7 @@ self.structures = {
       }, {
         name: 'description',
         title: "Description",
-        structureure_partable_type: "Spina::Text"  
+        structure_partable_type: "Spina::Text"  
       }],
       'structure2' => [{
         name: 'name_new',
